@@ -74,6 +74,6 @@ decision-makers: Кожин Максим
 
 Сервис получает данные через `WishRepository`, формирует документ и сохраняет его в выбранное пользователем место. При этом существующие интерфейсы между компонентами системы не требуют изменения.
 
-**Связанная диаграмма:** `uml/use-case.png`.
+![Связанная диаграмма:](uml/Use-CaseDiagram.png).
 
 **Связанные компоненты:** `MainWindow`, `ApplicationLogic`, `PdfExportService`, `WishRepository`, `OpenPDF`.
